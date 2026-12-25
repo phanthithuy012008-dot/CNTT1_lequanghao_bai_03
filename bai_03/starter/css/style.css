@@ -21,6 +21,7 @@ h3 {
   color: #1f5f8b;
 }
 
+/* Header */
 .site-header {
   display: flex;
   flex-wrap: wrap;
@@ -28,24 +29,25 @@ h3 {
   align-items: center;
   gap: 16px;
   padding: 16px 24px;
-  border-bottom: 1px solid #d3dde6 ;
+  border-bottom: 1px solid #d3dde6;
   background-color: #ffffff;
 }
 
+/* Logo */
 .logo {
-  font-family: "Quicksand" , Arial, Helvetica, sans-serif ;
+  font-family: "Quicksand", Arial, Helvetica, sans-serif;
   font-size: 1.5rem;
   font-weight: 700;
   text-decoration: none;
   color: #1f5f8b;
 }
 
+/* Menu điều hướng */
 .main-nav ul {
   display: flex;
   gap: 16px;
   padding: 0;
   margin: 0;
-  padding: 0;
   list-style: none;
 }
 
@@ -55,6 +57,7 @@ h3 {
   color: #1f5f8b;
 }
 
+/* Nhóm công cụ */
 .shop-tools {
   display: flex;
   flex-wrap: wrap;
@@ -62,15 +65,17 @@ h3 {
   gap: 16px;
 }
 
+/* Form tìm kiếm */
 .search-form {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 8px;
-
 }
 
+/* Giỏ hàng */
 .cart-link {
-  padding: 8px 16px ;
+  padding: 8px 16px;
   border-radius: 20px;
   font-weight: 700;
   text-decoration: none;
