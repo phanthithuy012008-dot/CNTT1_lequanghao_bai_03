@@ -21,19 +21,24 @@
         </ul>
       </nav>
       <div class="shop-tools">
-          <form class="search-form" action="/tim-kiem" method="GET">
-             <label for="tu_khoa">Tìm</label>
-             <input
-                type="text"
-                id="tu_khoa"
-                name="tu_khoa"
-                placeholder="Nhập từ khóa..."
-               required
-               >
-             <button type="submit">Tìm kiếm</button>
-          </form>
-        <a class="cart-link" href="https://example.com/gio-hang">Giỏ hàng (2)</a>
-      </div>
+  <!-- Tìm kiếm dùng GET vì từ khóa tìm kiếm có thể hiển thị trên URL và dễ chia sẻ -->
+      <form class="search-form" action="/tim-kiem" method="GET">
+      <label for="tu-khoa">Tìm</label>
+          <input
+            type="text"
+            id="tu-khoa"
+            name="tu_khoa"
+            placeholder="Ô gấp, áo mưa"
+            required
+          >
+     <button type="submit">Tìm</button>
+     </form>
+
+       <a class="cart-link" href="https://example.com/gio-hang">
+    Giỏ hàng (2)
+        </a>
+     </div>
+
     </header>
     <main>
       <h1>Đồ đi mưa cho sinh viên, giao tới ký túc xá</h1>
